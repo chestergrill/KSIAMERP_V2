@@ -1,0 +1,240 @@
+:root {
+  /* Background & Glow */
+  --kh-bg-gradient: linear-gradient(135deg, #ff0033 0%, #0066ff 100%);
+  --kh-bg-glow-warm: rgba(255, 64, 128, 0.24);
+  --kh-bg-glow-cool: rgba(64, 170, 255, 0.28);
+  --kh-bg-overlay-grid: rgba(255, 255, 255, 0.04);
+
+  /* Panel & Card Surfaces */
+  --kh-panel-surface: rgba(15, 23, 42, 0.44);
+  --kh-panel-border: rgba(255, 255, 255, 0.1);
+  --kh-panel-inner-highlight: rgba(255, 255, 255, 0.2);
+  --kh-panel-shadow: 0 32px 65px rgba(9, 16, 40, 0.48);
+  --kh-panel-blur: 22px;
+  --kh-panel-radius-desktop: 28px;
+  --kh-panel-radius-mobile: 22px;
+  --kh-panel-radius: var(--kh-panel-radius-desktop);
+  --kh-card-padding: 32px;
+  --kh-divider-color: rgba(255, 255, 255, 0.06);
+  --kh-logo-width: 260px;
+
+  /* Typography */
+  --kh-font-family-base: "Inter", "Noto Sans Thai", "Source Sans 3", system-ui, sans-serif;
+  --kh-font-weight-heading: 800;
+  --kh-letter-spacing-heading: -0.01em;
+  --kh-body-font-size: clamp(0.95rem, 1vw, 1.05rem);
+  --kh-text-primary: #ffffff;
+  --kh-text-secondary: rgba(208, 212, 222, 0.82);
+  --kh-text-muted: rgba(168, 176, 190, 0.56);
+  --kh-heading-shadow: 0 6px 24px rgba(9, 9, 20, 0.45);
+
+  /* Buttons & States */
+  --kh-btn-primary-gradient: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+  --kh-btn-error-gradient: linear-gradient(135deg, #dc2626 0%, #ef4444 50%, #f87171 100%);
+  --kh-btn-success-gradient: linear-gradient(135deg, #16a34a 0%, #22c55e 50%, #4ade80 100%);
+  --kh-btn-ghost-border: rgba(255, 255, 255, 0.4);
+  --kh-btn-spinner: #60a5fa;
+  --kh-btn-box-shadow-base: 0 8px 32px rgba(30, 64, 175, 0.3);
+  --kh-btn-box-shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.32);
+  --kh-btn-primary-border: rgba(59, 130, 246, 0.5);
+  --kh-btn-hover-border: rgba(124, 58, 237, 0.8);
+  --kh-btn-error-border: rgba(220, 38, 38, 0.8);
+  --kh-btn-success-border: rgba(34, 197, 94, 0.8);
+  --kh-btn-text-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+
+  /* Form Elements */
+  --kh-input-surface: rgba(15, 23, 42, 0.44);
+  --kh-input-border: rgba(255, 255, 255, 0.2);
+  --kh-input-highlight: rgba(255, 255, 255, 0.35);
+  --kh-input-border-active: rgba(64, 170, 255, 0.65);
+  --kh-input-focus-shadow: 0 0 0 4px rgba(64, 170, 255, 0.32);
+  --kh-input-label-scale: 0.72;
+  --kh-input-label-offset: -6px;
+  --kh-input-label-active: rgba(168, 198, 255, 0.85);
+  --kh-password-toggle-stroke: rgba(208, 212, 222, 0.82);
+  --kh-password-toggle-active: rgba(64, 170, 255, 0.92);
+  --kh-password-toggle-size: 32px;
+
+  /* Messaging & Alerts */
+  --kh-alert-info-surface: rgba(64, 170, 255, 0.18);
+  --kh-alert-info-border: rgba(64, 170, 255, 0.45);
+  --kh-alert-info-text: #9bd3ff;
+  --kh-alert-warn-surface: rgba(255, 181, 72, 0.12);
+  --kh-alert-warn-border: rgba(255, 181, 72, 0.45);
+  --kh-alert-warn-text: #ffc46b;
+  --kh-alert-error-surface: rgba(239, 68, 68, 0.16);
+  --kh-alert-error-border: rgba(239, 68, 68, 0.48);
+  --kh-alert-error-text: #fda4a4;
+  --kh-alert-success-surface: rgba(34, 197, 94, 0.16);
+  --kh-alert-success-border: rgba(34, 197, 94, 0.48);
+  --kh-alert-success-text: #86efac;
+  --kh-message-slot-height: 48px;
+  --kh-message-slot-radius: 16px;
+  --kh-message-slot-timeout: 10s;
+
+  /* Iconography */
+  --kh-icon-stroke: rgba(208, 212, 222, 0.82);
+  --kh-icon-stroke-active: rgba(64, 170, 255, 0.9);
+  --kh-icon-stroke-width: 1.75px;
+  --kh-icon-corner-radius: 4px;
+  --kh-badge-online: #22c55e;
+  --kh-badge-alert: #ef4444;
+  --kh-badge-pending: rgba(255, 181, 72, 0.8);
+
+  /* Layout */
+  --kh-layout-padding-vertical: 64px;
+  --kh-form-column-width: 360px;
+  --kh-layout-gap: 32px;
+  --kh-toast-surface: rgba(15, 23, 42, 0.44);
+  --kh-toast-border: rgba(255, 255, 255, 0.1);
+  --kh-skeleton-primary: rgba(168, 176, 190, 0.24);
+  --kh-skeleton-secondary: rgba(208, 212, 222, 0.18);
+  --kh-layout-breakpoint-compact: 540px;
+
+  /* Appbar */
+  --kh-appbar-height: 72px;
+  --kh-appbar-padding-x: 32px;
+  --kh-appbar-background: rgba(15, 23, 42, 0.38);
+  --kh-appbar-border: rgba(255, 255, 255, 0.08);
+  --kh-appbar-shadow: 0 30px 60px rgba(9, 16, 40, 0.55);
+
+  /* Workspace Status Bar */
+  --kh-statusbar-background: rgba(15, 23, 42, 0.55);
+  --kh-statusbar-border: rgba(148, 163, 184, 0.16);
+  --kh-statusbar-chip-background: rgba(15, 23, 42, 0.36);
+  --kh-statusbar-chip-border: rgba(148, 163, 184, 0.22);
+  --kh-statusbar-chip-dot: rgba(125, 211, 252, 0.9);
+  --kh-statusbar-chip-dot-warn: rgba(248, 113, 113, 0.95);
+  --kh-statusbar-warning-background: rgba(248, 113, 113, 0.16);
+  --kh-statusbar-warning-border: rgba(248, 113, 113, 0.4);
+
+  /* Sidebar (Workspace Prototype) */
+  --kh-sidebar-width: 248px;
+  --kh-sidebar-width-collapsed: 96px;
+  --kh-sidebar-toggle-size: 42px;
+  --kh-sidebar-background: linear-gradient(135deg, rgba(15, 23, 42, 0.75), rgba(12, 20, 36, 0.65));
+  --kh-sidebar-border: rgba(255, 255, 255, 0.08);
+  --kh-sidebar-shadow: 0 40px 80px rgba(9, 16, 40, 0.45);
+  --kh-sidebar-toggle-surface: rgba(15, 23, 42, 0.38);
+  --kh-sidebar-toggle-border: rgba(255, 255, 255, 0.14);
+  --kh-sidebar-toggle-hover: rgba(96, 165, 250, 0.14);
+  --kh-sidebar-group-label: rgba(148, 163, 184, 0.62);
+  --kh-sidebar-toggle-delay: 0s;
+  --kh-sidebar-transition-position-delay: 0s;
+  --kh-sidebar-transition-size-delay: 0s;
+  --kh-sidebar-transition-appearance-delay: 0s;
+  --kh-sidebar-content-delay: 0s;
+  --kh-sidebar-radius-delay: 0s;
+
+  --kh-sidebar-delay-shrinking-position: 0.15s;
+  --kh-sidebar-delay-shrinking-size: 0.1875s;
+  --kh-sidebar-delay-shrinking-appearance: 0.2s;
+  --kh-sidebar-delay-shrinking-toggle-position: 0.075s;
+  --kh-sidebar-delay-shrinking-toggle-size: 0.1875s;
+  --kh-sidebar-delay-shrinking-radius: 0.4375s;
+
+  --kh-sidebar-delay-hidden-toggle-position: 0.05625s;
+  --kh-sidebar-delay-hidden-toggle-size: 0.025s;
+
+  --kh-sidebar-delay-expanding-position: 0.9s;
+  --kh-sidebar-delay-expanding-size: 0.9s;
+  --kh-sidebar-delay-expanding-appearance: 2.1s;
+  --kh-sidebar-delay-expanding-toggle-position: 1.2s;
+  --kh-sidebar-delay-expanding-content: 2.4s;
+
+  /* Status Container Animation */
+  --kh-status-travel-duration: 1.2s;
+  --kh-status-scale-duration: 0.78s;
+  --kh-status-card-delay: calc(var(--kh-status-travel-duration, 1.2s) / 80 + 0.1s);
+  --kh-status-content-delay: 0.36s;
+
+  /* Overlay & Modal */
+  --kh-overlay-dim: rgba(51, 65, 85, 0.62);
+  --kh-overlay-blur: 22px;
+
+  /* Motion */
+  --kh-motion-duration-short: 160ms;
+  --kh-motion-duration-medium: 320ms;
+  --kh-motion-duration-long: 640ms;
+  --kh-motion-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --kh-motion-ease-emphasized: cubic-bezier(0.18, 0.89, 0.32, 1.28);
+  --kh-motion-ease-fade: cubic-bezier(0.4, 0, 0.6, 1);
+
+  /* Data Visualization */
+  --kh-kpi-shadow: 0 8px 28px rgba(9, 9, 20, 0.4);
+  --kh-sparkline-primary: #3b82f6;
+  --kh-sparkline-success: #22c55e;
+  --kh-chart-overlay: rgba(15, 23, 42, 0.44);
+  --kh-chart-border: rgba(255, 255, 255, 0.08);
+  --kh-chart-blur: 16px;
+  --kh-chart-axis-label: rgba(208, 212, 222, 0.65);
+  --kh-chart-grid-line: rgba(208, 212, 222, 0.12);
+
+  /* Focus & Accessibility */
+  --kh-focus-ring: 0 0 0 3px rgba(64, 170, 255, 0.9);
+  --kh-focus-ring-inverse: 0 0 0 3px rgba(255, 255, 255, 1);
+  --kh-aria-live-mode: polite;
+}
+
+:root[data-theme="light"],
+body[data-theme="light"] {
+  /* Background & Glow (Light) */
+  --kh-bg-gradient: linear-gradient(135deg, #f5f7ff 0%, #edf2ff 48%, #dbeafe 100%);
+  --kh-bg-glow-warm: rgba(255, 170, 120, 0.22);
+  --kh-bg-glow-cool: rgba(125, 180, 255, 0.18);
+  --kh-bg-overlay-grid: rgba(61, 61, 73, 0.06);
+
+  /* Panel & Card Surfaces (Light) */
+  --kh-panel-surface: rgba(255, 255, 255, 0.82);
+  --kh-panel-border: rgba(32, 41, 58, 0.14);
+  --kh-panel-inner-highlight: rgba(255, 255, 255, 0.55);
+  --kh-panel-shadow: 0 24px 48px rgba(43, 64, 120, 0.18);
+  --kh-panel-blur: 18px;
+  --kh-divider-color: rgba(51, 65, 85, 0.18);
+
+  /* Typography (Light) */
+  --kh-text-primary: #0f172a;
+  --kh-text-secondary: rgba(30, 41, 59, 0.76);
+  --kh-text-muted: rgba(51, 65, 85, 0.54);
+  --kh-heading-shadow: 0 4px 16px rgba(148, 163, 184, 0.32);
+
+  /* Buttons & States (Light) */
+  --kh-btn-primary-gradient: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 50%, #60a5fa 100%);
+  --kh-btn-error-gradient: linear-gradient(135deg, #b91c1c 0%, #ef4444 52%, #f87171 100%);
+  --kh-btn-success-gradient: linear-gradient(135deg, #15803d 0%, #22c55e 52%, #86efac 100%);
+  --kh-btn-ghost-border: rgba(30, 41, 59, 0.26);
+  --kh-btn-primary-border: rgba(37, 99, 235, 0.5);
+  --kh-btn-hover-border: rgba(109, 40, 217, 0.55);
+
+  /* Status & Chip */
+  --kh-badge-online: #16a34a;
+  --kh-alert-info-surface: rgba(59, 130, 246, 0.16);
+  --kh-alert-info-border: rgba(37, 99, 235, 0.32);
+  --kh-alert-info-text: #1d4ed8;
+  --kh-alert-warn-surface: rgba(250, 204, 21, 0.28);
+  --kh-alert-warn-border: rgba(202, 138, 4, 0.32);
+  --kh-alert-warn-text: #854d0e;
+  --kh-alert-error-surface: rgba(248, 113, 113, 0.22);
+  --kh-alert-error-border: rgba(225, 29, 72, 0.32);
+  --kh-alert-error-text: #b91c1c;
+  --kh-alert-success-surface: rgba(34, 197, 94, 0.24);
+  --kh-alert-success-border: rgba(22, 163, 74, 0.32);
+  --kh-alert-success-text: #15803d;
+
+  /* Iconography (Light) */
+  --kh-icon-stroke: rgba(30, 41, 59, 0.78);
+  --kh-icon-stroke-active: rgba(37, 99, 235, 0.9);
+
+  /* Overlay & Focus (Light) */
+  --kh-overlay-dim: rgba(15, 23, 42, 0.38);
+  --kh-focus-ring: 0 0 0 3px rgba(59, 130, 246, 0.75);
+  --kh-focus-ring-inverse: 0 0 0 3px rgba(15, 23, 42, 0.82);
+}
+
+@media (max-width: 540px) {
+  :root {
+    --kh-panel-radius: var(--kh-panel-radius-mobile);
+    --kh-layout-padding-vertical: 36px;
+    --kh-logo-width: 200px;
+  }
+}
